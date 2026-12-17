@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "St. Pete Acting Coach | Gillian Arnold Atlas — On-Camera Acting Coaching",
-    "description": "On-camera acting coaching in St. Petersburg, Florida with Gillian Arnold Atlas — award-winning director & coach, 40+ years in TV and film. Book a session.",
+    "title": "St. Pete Acting Coach & Acting Classes | Gillian Arnold Atlas",
+    "description": "Acting coach in St. Petersburg, FL. Private coaching, workshops and self-tape help with award-winning TV director Gillian Arnold Atlas. In person or online.",
     "ogImage": "/images/og-image.jpg"
   },
   "nav": {
@@ -11,7 +11,7 @@
     "links": [
       { "label": "About", "href": "/#about" },
       { "label": "Services", "href": "/#services" },
-      { "label": "Gallery", "href": "/gallery" },
+      { "label": "Gallery", "href": "/gallery/" },
       { "label": "Resources", "href": "/resources/" },
       { "label": "Testimonials", "href": "/#testimonials" },
       { "label": "Contact", "href": "/#contact" }
@@ -20,7 +20,7 @@
     "ctaHref": "/#contact"
   },
   "hero": {
-    "eyebrow": "On-Camera Acting Coach",
+    "eyebrow": "On-Camera Acting Coach · St. Petersburg, FL",
     "titleLine1": "TRAIN WITH THE",
     "titleLine2Gold": "EYE OF A DIRECTOR.",
     "titleLine3": "PERFORM WITH THE",
@@ -111,7 +111,7 @@
   },
   "services": {
     "eyebrow": "Work With Gillian",
-    "heading": "Acting Training & Coaching",
+    "heading": "Acting Classes & Coaching in St. Petersburg",
     "items": [
       {
         "icon": "chair",
@@ -150,6 +150,48 @@
       }
     ]
   },
+  "faq": {
+    "eyebrow": "Good To Know",
+    "heading": "Acting Coaching Questions, Answered",
+    "items": [
+      {
+        "question": "Where is Gillian based?",
+        "answer": "Gillian Arnold Atlas is an on-camera acting coach based in St. Petersburg, Florida. She works with actors across the Tampa Bay area in person, at the studio or at your home, and with actors anywhere over video.",
+        "linkLabel": "",
+        "linkHref": ""
+      },
+      {
+        "question": "Do you offer acting classes, or only private coaching?",
+        "answer": "Both. You can train one-on-one with private or online coaching, or join a group in the Taking Direction Workshop, a 4-week intensive on acting from a director's perspective.",
+        "linkLabel": "What to look for in an acting class",
+        "linkHref": "/resources/best-acting-classes-st-petersburg-fl/"
+      },
+      {
+        "question": "Do I need acting experience?",
+        "answer": "No. Gillian works with people of any skill level, from actors preparing for auditions, film and television to people who just want to have fun with it.",
+        "linkLabel": "What is on-camera acting?",
+        "linkHref": "/resources/what-is-on-camera-acting/"
+      },
+      {
+        "question": "Can you help me with a self-tape or an audition?",
+        "answer": "Yes. Send your audition tape online and work through it with Gillian over video until it's ready to go to the casting agent.",
+        "linkLabel": "How to prepare a self-tape",
+        "linkHref": "/resources/how-to-prepare-for-a-self-tape-audition/"
+      },
+      {
+        "question": "What makes Gillian different from other acting coaches?",
+        "answer": "She's a director. Gillian has more than 40 years of international experience and has directed hundreds of episodes of television across Australia and Asia, so she coaches you on what a director is actually looking for.",
+        "linkLabel": "",
+        "linkHref": ""
+      },
+      {
+        "question": "How do I book a session?",
+        "answer": "Fill in the short form on this page, or call or email. Gillian personally responds to every inquiry.",
+        "linkLabel": "Request a session",
+        "linkHref": "/#contact"
+      }
+    ]
+  },
   "serviceStrip": {
     "items": [
       { "icon": "chair", "label": "Private Coaching" },
@@ -177,6 +219,6 @@
     "brandLine1": "ACTING COACH",
     "brandLine2": "GILLIAN ARNOLD ATLAS",
     "tagline": "On-camera acting coaching in St. Petersburg, Florida.",
-    "copyright": "© 2024 Gillian Arnold Atlas. All Rights Reserved."
+    "copyright": "© 2026 Gillian Arnold Atlas. All Rights Reserved."
   }
 }

@@ -1,0 +1,28 @@
+---
+import Icon from "./Icon.astro";
+interface Props { data: any; }
+const { data } = Astro.props;
+---
+<section class="section faq" id="faq">
+  <div class="container">
+    <div class="svc__head reveal">
+      <p class="eyebrow">{data.eyebrow}</p>
+      <h2 class="svc__title">{data.heading}</h2>
+      <div class="divider-gold"></div>
+    </div>
+
+    <div class="faq__list reveal" data-delay="1">
+      {data.items.map((f: any) => (
+        <details class="faq__item">
+          <summary class="faq__q"><h3>{f.question}</h3><span class="faq__mark" aria-hidden="true"></span></summary>
+          <div class="faq__a">
+            <p>{f.answer}</p>
+            {f.linkHref && f.linkLabel && (
+              <a class="svc__link" href={f.linkHref}>{f.linkLabel} <Icon name="arrow" class="icon" /></a>
+            )}
+          </div>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>

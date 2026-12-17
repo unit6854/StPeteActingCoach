@@ -9,13 +9,25 @@ import ValueProps from "../components/ValueProps.astro";
 import About from "../components/About.astro";
 import Testimonials from "../components/Testimonials.astro";
 import Services from "../components/Services.astro";
+import Faq from "../components/Faq.astro";
 import Contact from "../components/Contact.astro";
 import ServiceStrip from "../components/ServiceStrip.astro";
 import Footer from "../components/Footer.astro";
 import Divider from "../components/Divider.astro";
+
+// The same questions shown on the page, in a form search engines and AI tools read directly.
+const faqSchema = {
+  "@type": "FAQPage",
+  "@id": `${Astro.site!.href.replace(/\/$/, "")}/#faq`,
+  mainEntity: data.faq.items.map((f: any) => ({
+    "@type": "Question",
+    name: f.question,
+    acceptedAnswer: { "@type": "Answer", text: f.answer },
+  })),
+};
 ---
 
-<Layout preloadImage={data.hero.heroImage}>
+<Layout preloadImage={data.hero.heroImage} schema={faqSchema}>
   <Nav data={data.nav} />
   <main>
     <Hero data={data.hero} />
@@ -29,6 +41,8 @@ import Divider from "../components/Divider.astro";
     <Testimonials data={data.testimonials} />
     <Divider />
     <Services data={data.services} />
+    <Divider />
+    <Faq data={data.faq} />
     <Divider />
     <Contact data={data.contact} social={data.social} />
   </main>

@@ -176,6 +176,23 @@ collections:
                   - { label: "Button Label", name: "ctaLabel", widget: "string" }
                   - { label: "Button Link", name: "ctaHref", widget: "string" }
 
+          # ---------- QUESTIONS & ANSWERS ----------
+          - label: "Questions & Answers"
+            name: "faq"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Heading", name: "heading", widget: "string" }
+              - label: "Questions"
+                name: "items"
+                widget: "list"
+                summary: "{{fields.question}}"
+                fields:
+                  - { label: "Question", name: "question", widget: "string" }
+                  - { label: "Answer", name: "answer", widget: "text" }
+                  - { label: "Link Label (optional)", name: "linkLabel", widget: "string", required: false }
+                  - { label: "Link (optional)", name: "linkHref", widget: "string", required: false }
+
           # ---------- SERVICE STRIP ----------
           - label: "Footer Service Strip"
             name: "serviceStrip"
@@ -250,6 +267,11 @@ collections:
         widget: "file"
         hint: "Photo (JPG, PNG, WEBP, AVIF, GIF) or video (MP4 recommended — most .MOV files won't play in browsers)."
       - { label: "Caption", name: "caption", widget: "string", required: false }
+      - label: "Photo description (for Google)"
+        name: "alt"
+        widget: "string"
+        required: false
+        hint: "One plain sentence saying what's in the photo. Not shown on the page; Google and screen readers use it."
       - label: "Date"
         name: "date"
         widget: "datetime"
